@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.52.2"
+  version: "1.53.0"
 
 package:
   name: typos
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/crate-ci/typos/archive/v${{ version }}.tar.gz
-  sha256: 72d8b9ab9cc54512865f51d8ff65903532785b1c32d58fc4e179ddf89299c5be
+  sha256: ff47281e0ca32edd8489910d5e34c74236b65ccb271acc5f92c7d32eff8012a4
 
 build:
   number: 0
